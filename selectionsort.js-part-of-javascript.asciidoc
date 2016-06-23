@@ -1,4 +1,4 @@
-Welcome to the selectionsort.js wiki!
+Have to use this wiki page because code wasn't working.
 
 
 
